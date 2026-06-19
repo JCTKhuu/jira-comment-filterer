@@ -21,5 +21,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `MutationObserver`-based re-filtering as comments stream in, plus SPA route-change detection so filters re-apply between tickets without a page reload.
 - `@downloadURL` / `@updateURL` directives so Tampermonkey can auto-update from the `main` branch on GitHub.
 
-[Unreleased]: https://github.com/jason-khuu-fanduel/jira-comment-filter/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/jason-khuu-fanduel/jira-comment-filter/releases/tag/v1.0.0
+[Unreleased]: https://github.com/jctkhuu/jira-comment-filter/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/jctkhuu/jira-comment-filter/releases/tag/v1.0.0

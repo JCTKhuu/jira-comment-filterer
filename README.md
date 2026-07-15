@@ -40,6 +40,8 @@ The author name must match what JIRA displays in the comment header. The filter 
 - "Latest only" sorts by numeric comment ID — JIRA IDs are monotonically increasing, so the highest is the most recent regardless of ascending/descending list order
 - A `MutationObserver` re-runs the filter (debounced) as JIRA streams comments in, and a second observer watches `location.href` for SPA route changes
 
+For a full breakdown of the code structure and every function, see [`ARCHITECTURE.md`](./ARCHITECTURE.md).
+
 ## Settings storage
 
 Settings live in Tampermonkey storage under the key `jira-cf-settings` and have the shape:
